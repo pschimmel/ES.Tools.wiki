@@ -341,3 +341,4 @@ healthchecksdb
 /NuGet.txt
 /.vs
 /.vs/*.sqlite
+/.vs/slnx.sqlite

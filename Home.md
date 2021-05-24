@@ -59,5 +59,5 @@
 ### UI
 
 - [**DependencyPropertyWatcher**](DependencyPropertyWatcher) - Watches a dependency property and casts an event when the value changes.
-- [**DispatcherWrapper**](DispatcherWrapper) - Wrapper that wraps a WPF dispatcher. In unit tests you can easily replace the default dispatcher by a tesing implementation.
+- [**DispatcherWrapper**](DispatcherWrapper) - Wrapper that wraps a WPF dispatcher. In unit tests you can easily replace the default dispatcher by a mocked implementation for testing.
 - [**TreeHelper**](TreeHelper) - Extension methods that help navigate the WPF visual tree and logical tree.elcome to the ES.Tools wiki!
