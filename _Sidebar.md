@@ -1,53 +1,56 @@
 ### Basic Tools (*ES.Tools.Core*)
 
 * Infrastructure
-    - [**Services**](Services)
-    - [**TempServiceReplacement**](TempServiceReplacement)
-    - [**Utilities**](Utilities)
+    - [**Services**](Services.md)
+    - [**TempServiceReplacement**](TempServiceReplacement.md)
+    - [**Utilities**](Utilities.md)
 
 * MVVM
-    - [**ActionCommand**](ActionCommand)
-    - [**NotifyObject**](NotifyObject)
-    - [**ViewFactory**](ViewFactory)
-    - [**ViewModel**](ViewModel)
-    - [**ViewModelExtensions**](ViewModelExtensions)
+    - [**ActionCommand**](ActionCommand.md)
+    - [**NotifyObject**](NotifyObject.md)
+    - [**ViewFactory**](ViewFactory.md)
+    - [**ViewModel**](ViewModel.md)
+    - [**ViewModelExtensions**](ViewModelExtensions.md)
 
 ### Controls (*ES.Tools*)
 
 * Adorners
-    - [**ControlAdorner**](ControlAdorner)
-    - [**DataTemplateAdorner**](DataTemplateAdorner)
+    - [**ControlAdorner**](ControlAdorner.md)
+    - [**DataTemplateAdorner**](DataTemplateAdorner.md)
 
 * Behaviors
-    - [**AutoScrollToCurrentItemBehavior**](AutoScrollToCurrentItemBehavior) 
-    - [**TextBoxBehavior**](TextBoxBehavior)
-    - [**PasswordBoxBehavior**](PasswordBoxBehavior)
+    - [**AutoScrollToCurrentItemBehavior**](AutoScrollToCurrentItemBehavior.md) 
+    - [**TextBoxBehavior**](TextBoxBehavior.md)
+    - [**PasswordBoxBehavior**](PasswordBoxBehavior.md)
  
 * Controls
-    - [**Accordion**](Accordion)
-    - [**AnimatedProgressBar**](AnimatedProgressBar)
-    - [**AutoGrayableImage**](AutoGrayableImage)
-    - [**CustomItemsControl**](CustomItemsControl)
-    - [**Donut**](Donut)
-    - [**DonutSegment**](DonutSegment)
-    - [**Gauge**](Gauge)
-    - [**Indicator**](Indicators)
-    - [**Meter**](Meter)
-    - [**OfficeSlider**](OfficeSlider)
-    - [**PieSegment**](PieSegment)
-    - [**ProgressCircle**](ProgressCircle)
-    - [**Switch**](Switch)
+    - [**Accordion**](Accordion.md)
+    - [**AnimatedProgressBar**](AnimatedProgressBar.md)
+    - [**AutoGrayableImage**](AutoGrayableImage.md)
+    - [**CustomItemsControl**](CustomItemsControl.md)
+    - [**Donut**](Donut.md)
+    - [**DonutSegment**](DonutSegment.md)
+    - [**Gauge**](Gauge.md)
+    - [**Indicator**](Indicators.md)
+    - [**Meter**](Meter.md)
+    - [**OfficeSlider**](OfficeSlider.md)
+    - [**PieSegment**](PieSegment.md)
+    - [**ProgressCircle**](ProgressCircle.md)
+    - [**Switch**](Switch.md)
 
 * Converters
-    - [**BooleanToVisibilityConverter**](Converters)
-    - [**ColorToStringConverter**](Converter)
-    - [**DateTimeToTimeSpanConverter**](Converters)
-    - [**TextTrimmingConverter**](Converters)
+    - [**BooleanToVisibilityConverter**](Converters.md)
+    - [**ColorToStringConverter**](Converter.md)
+    - [**DateTimeToTimeSpanConverter**](Converters.md)
+    - [**TextTrimmingConverter**](Converters.md)
 
 * Effects
-    - [**GrayscaleEffect**](GrayscaleEffect)
+    - [**GrayscaleEffect**](GrayscaleEffect.md)
 
-* UI
-    - [**DependencyPropertyWatcher**](DependencyPropertyWatcher)
-    - [**DispatcherWrapper**](DispatcherWrapper)
-    - [**TreeHelper**](TreeHelper)
+* Infrastructure
+    - [**SharedResourceDictionary**](SharedResourceDictionary.md)
+
+* * UI
+    - [**DependencyPropertyWatcher**](DependencyPropertyWatcher.md)
+    - [**DispatcherWrapper**](DispatcherWrapper.md)
+    - [**TreeHelper**](TreeHelper.md)
