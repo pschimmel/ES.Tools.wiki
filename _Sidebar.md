@@ -1,6 +1,7 @@
 ### Basic Tools (*ES.Tools.Core*)
 
 * Infrastructure
+    - [**EventService**](EventService.md)
     - [**Services**](Services.md)
     - [**TempServiceReplacement**](TempServiceReplacement.md)
     - [**Utilities**](Utilities.md)

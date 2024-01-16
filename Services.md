@@ -1,7 +1,7 @@
 # Services
 Namespace: **ES.Tools.Core.Infrastructure** *(ES.Tools.Core)*
 
-**Services** provides an infrastructure for services. It can be used as simple DI container. It is a singleton  class.
+**Services** provides an infrastructure for services. It can be used as simple DI container. This is a singleton class.
 
 ### Methods
 
